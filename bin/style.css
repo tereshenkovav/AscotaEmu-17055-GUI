@@ -1,0 +1,110 @@
+QPushButton { background-color: #d0d0d0; font-size: 14px;
+  border: 2px solid #4287ff; border-radius:3px; padding: 5px; min-width: 75px; }
+QPushButton:hover { background-color: #e0e0e0; }
+
+QHeaderView {
+    background-color: #fff;
+    font-size:12px;
+}
+QHeaderView::section:horizontal {
+    color: #fff;
+    border-style: solid;
+    background-color: qlineargradient( x1: 0, y1: 0, x2: 0, y2: 1,
+                                        stop: 0 #4287ff, stop: 1 #356ccc);
+ }
+QTableView {
+    border: 2px solid #3873d9;
+    border-top-color: #4287ff;
+    border-radius: 4px;
+    background-color: #fff;
+    gridline-color: #777;
+    selection-background-color: #aaa;
+    color:#333;
+    font-size:14px;
+    font-family:Courier New;
+ }
+
+QLineEdit {
+    background-color: #e0e0f0;
+    font-size:14px;
+}
+QTabWidget {
+    background-color: #e0e0f0;
+    font-size:14px;
+}
+
+QTextEdit {
+    background-color: #e0e0f0;
+    font-size:16px;
+}
+QPlainTextEdit {
+    background-color: #e0e0f0;
+    font-size:16px;
+    font-family:Courier New;
+}
+QDateEdit {
+    background-color: #e0e0f0;
+    font-size:14px;
+}
+QTimeEdit {
+    background-color: #e0e0f0;
+    font-size:14px;
+}
+QComboBox {
+    background-color: #e0e0f0;
+    font-size:14px;
+}
+QLabel {
+    color: #404040;
+    font-size:14px;
+}
+
+QListWidget {
+    border: 2px solid #3873d9;
+    border-top-color: #4287ff;
+    border-radius: 4px;
+    background-color: #fff;
+    gridline-color: #777;
+    selection-background-color: #aaa;
+    color:#333;
+    font-size:16px;
+    font-family:Courier New;
+ }
+
+
+/* Далее идет стилизация элементов интерфейса, создаваемых скриптом */
+
+QPushButton[cssclass="ascota"] { background-color: #e0e0e0; font-size: 12px;
+  border: 1px solid #800000; border-radius:1px; padding: 1px; min-width: 0px; }
+QPushButton[cssclass="ascota"]:hover { background-color: #ffffff; }
+
+QPushButton[cssclass="ascota"][togglebutton="true"] {
+  border-left: 2px solid #ffffff;
+  border-top: 2px solid #ffffff;
+  border-right: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+}
+
+QPushButton[cssclass="ascota"][togglebutton="true"]:checked {
+  border-left: 2px solid #000000;
+  border-top: 2px solid #000000;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+QPushButton[cssclass="ascota"]:disabled { background-color: #A0A0A0;
+  border: 1px solid #A0A0A0; border-radius:1px; padding: 1px; }
+
+QLabel[cssclass="ascota"] {
+    color: #800000;
+    font-size:12px;
+}
+QLineEdit[cssclass="ascota"] {
+    background-color: #ffffff;
+    font-size:12px;
+}
+QRadioButton[cssclass="ascota"] {
+    color:#ff0000;
+    background-color: #ffffff;
+    font-size:12px;
+}

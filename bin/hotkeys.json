@@ -1,0 +1,11 @@
+[
+{ "action":"Edit", "key":"F4"},
+{ "action":"Translate", "key":"F5"},
+{ "action":"Execute", "key":"F6"},
+{ "action":"ExecuteFrom", "key":"Ctrl+F6"},
+{ "action":"Stop", "key":"F7"},
+{ "action":"ClearMsg", "key":"F8"},
+{ "action":"ClearTerm", "key":"F9"},
+{ "action":"ReloadModule", "key":"F10"},
+{ "action":"InitApp", "key":"Ctrl+R"}
+]

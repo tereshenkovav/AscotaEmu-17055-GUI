@@ -1,0 +1,38 @@
+import Ascota
+def event_1():
+    Ascota.writeLog('Button Run1 clicked')
+    return
+
+def init_app():
+    Ascota.addButton(20,10,40,30,'Run 1','event_1')
+    Ascota.addInput(10,60,100,40,'','input1')
+    Ascota.addRadioButtons2(150,10,'Radio1 V1','Radio1 V2','group1')
+    Ascota.addRadioButtons3(300,10,'Radio2 V1','Radio2 V2','Radio3 V3','group2')
+    Ascota.addLabel(400,10,'Simple label')
+    Ascota.writeLog('UI build OK')
+    return
+
+def start_translate():
+    return
+
+def start_execute(s):
+    return
+
+def translate(num,line):
+    Ascota.setLineValues(num,str(num)+'A',str(num)+'B')
+    Ascota.writeLog('translate OK')
+    if line=="read I; clr;":
+        Ascota.addStopsArray(num,["0/0(+2)","5/3","10/4","14/3","15/6R"])
+    if line=="read II; clr;":
+        Ascota.addStopsArray(num,["5/3","10/4","12/3","15/6R"])
+    if line=="read III; clr;":
+        Ascota.addStopsArray(num,["5/3","10/4","15/6R","41/3"])
+    if line=="read IV; clr;":
+        Ascota.addStopsArray(num+1,["5/3","10/4","15/6R","35/3","41/3"])
+
+def execute(num,value1,value2,commands):
+    res=""
+    for cmd in commands:
+        res+="num: "+str(num)+", CMD: "+cmd+", V1: "+value1+", V2:"+value2
+    Ascota.writeLog(res)
+    return False
