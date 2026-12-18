@@ -7,7 +7,7 @@
 Проект создан на C++ 17 и использует фреймворк Qt 5.
 
 Пример готового разработанного эмулятора для выполнения в графической оболочке: 
-[https://alple.net/arif-ru/ascota170/emulator/download_ascota170_emulator.php](https://alple.net/arif-ru/ascota170/emulator/download_ascota170_emulator.php)
+[zip-архив](https://alple.net/arif-ru/ascota170/emulator/download_ascota170_emulator.php)
 
 ## Сборка
 
